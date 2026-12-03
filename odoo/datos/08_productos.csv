@@ -1,0 +1,17 @@
+id,default_code,name,detailed_type,categ_id/id,list_price,standard_price,sale_ok,purchase_ok,available_in_pos
+prod_whey_choc,PRO-001,Proteína whey chocolate 1 kg,product,pcat_proteinas,34.90,18.50,1,1,1
+prod_whey_vain,PRO-002,Proteína whey vainilla 1 kg,product,pcat_proteinas,34.90,18.50,1,1,1
+prod_vegana,PRO-003,Proteína vegana 750 g,product,pcat_proteinas,32.50,17.00,1,1,1
+prod_barrita_choc,BAR-001,Barrita proteica chocolate 60 g,product,pcat_barritas,2.50,1.10,1,1,1
+prod_barrita_cac,BAR-002,Barrita proteica cacahuete 60 g,product,pcat_barritas,2.50,1.10,1,1,1
+prod_barrita_avena,BAR-003,Barrita de avena y frutos rojos 40 g,product,pcat_barritas,1.80,0.75,1,1,1
+prod_agua,BEB-001,Agua mineral 50 cl,product,pcat_bebidas,1.00,0.25,1,1,1
+prod_isotonica,BEB-002,Bebida isotónica 50 cl,product,pcat_bebidas,2.20,0.90,1,1,1
+prod_energetica,BEB-003,Bebida energética 25 cl,product,pcat_bebidas,2.50,1.00,1,1,1
+prod_guantes,ACC-001,Guantes de entrenamiento,product,pcat_accesorios,19.90,8.00,1,1,1
+prod_toalla,ACC-002,Toalla de microfibra GenteFit,product,pcat_accesorios,12.00,4.50,1,1,1
+prod_botella,ACC-003,Botella shaker 700 ml,product,pcat_accesorios,8.50,2.80,1,1,1
+prod_comba,ACC-004,Comba de velocidad,product,pcat_accesorios,14.90,5.50,1,1,1
+prod_esterilla,EQU-001,Esterilla de yoga 6 mm,product,pcat_equipamiento,24.90,10.00,1,1,1
+prod_kettlebell,EQU-002,Kettlebell 12 kg,product,pcat_equipamiento,39.90,19.00,1,1,1
+prod_banda,EQU-003,Banda elástica de resistencia (set de 3),product,pcat_equipamiento,18.90,7.00,1,1,1

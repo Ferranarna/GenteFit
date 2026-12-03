@@ -1,0 +1,14 @@
+id,name,job_title,department_id/id,parent_id/id,work_email,work_phone
+emp_gerente,Marta Soler Vidal,Gerente / Director general,dep_direccion,,marta.soler@gentefit.es,930000001
+emp_encargado,Jordi Puig Ferrer,Encargado del centro,dep_operaciones,emp_gerente,jordi.puig@gentefit.es,930000002
+emp_contable,Lucía Romero Gil,Contable,dep_finanzas,emp_gerente,lucia.romero@gentefit.es,930000003
+emp_marketing,Pablo Navarro Ruiz,Responsable de Comunicación y Marketing,dep_marketing,emp_gerente,pablo.navarro@gentefit.es,930000004
+emp_informatica,Sergio Costa Martín,Técnico de Informática,dep_informatica,emp_gerente,sergio.costa@gentefit.es,930000005
+emp_recep1,Laura Gómez Serra,Recepcionista,dep_recepcion,emp_encargado,laura.gomez@gentefit.es,930000006
+emp_recep2,Andrea Molina Pons,Recepcionista,dep_recepcion,emp_encargado,andrea.molina@gentefit.es,930000007
+emp_mon1,Carlos Ortega Ramos,Monitor / Entrenador,dep_entrenamiento,emp_encargado,carlos.ortega@gentefit.es,930000008
+emp_mon2,Elena Vidal Castro,Monitora / Entrenadora,dep_entrenamiento,emp_encargado,elena.vidal@gentefit.es,930000009
+emp_mon3,David Herrera López,Monitor / Entrenador,dep_entrenamiento,emp_encargado,david.herrera@gentefit.es,930000010
+emp_mon4,Nuria Campos Rius,Monitora / Entrenadora,dep_entrenamiento,emp_encargado,nuria.campos@gentefit.es,930000011
+emp_mon5,Marc Sala Prats,Monitor / Entrenador,dep_entrenamiento,emp_encargado,marc.sala@gentefit.es,930000012
+emp_mon6,Irene Font Marín,Monitora / Entrenadora,dep_entrenamiento,emp_encargado,irene.font@gentefit.es,930000013

@@ -1,0 +1,8 @@
+id,name,parent_id/id
+pcat_gentefit,GenteFit,product.product_category_all
+pcat_suplementacion,Suplementación,pcat_gentefit
+pcat_proteinas,Proteínas,pcat_suplementacion
+pcat_barritas,Barritas,pcat_suplementacion
+pcat_bebidas,Bebidas,pcat_suplementacion
+pcat_accesorios,Accesorios,pcat_gentefit
+pcat_equipamiento,Equipamiento fitness,pcat_gentefit

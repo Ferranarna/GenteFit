@@ -1,0 +1,8 @@
+id,name,parent_id/id
+dep_direccion,Dirección,
+dep_finanzas,Administración y Finanzas,dep_direccion
+dep_operaciones,Operaciones,dep_direccion
+dep_recepcion,Recepción,dep_operaciones
+dep_entrenamiento,Entrenamiento,dep_operaciones
+dep_marketing,Comunicación y Marketing,dep_direccion
+dep_informatica,Informática,dep_direccion
