@@ -27,6 +27,8 @@ services:
       - odoo-web-data:/var/lib/odoo
       - ./addons:/mnt/extra-addons
       - ./xsd:/mnt/gentefit-xsd:ro
+      - ./oca:/mnt/oca-addons:ro
+      - ./config:/etc/odoo:ro
     restart: unless-stopped
 
 volumes:
