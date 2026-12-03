@@ -1,0 +1,17 @@
+id,product_tmpl_id/id,partner_id/id,price,min_qty,delay
+si_whey_choc,prod_whey_choc,prov_nutrisport,18.50,10,5
+si_whey_vain,prod_whey_vain,prov_nutrisport,18.50,10,5
+si_vegana,prod_vegana,prov_nutrisport,17.00,6,5
+si_barrita_choc,prod_barrita_choc,prov_nutrisport,1.10,48,3
+si_barrita_cac,prod_barrita_cac,prov_nutrisport,1.10,48,3
+si_barrita_avena,prod_barrita_avena,prov_nutrisport,0.75,48,3
+si_agua,prod_agua,prov_hidrafit,0.25,96,2
+si_isotonica,prod_isotonica,prov_hidrafit,0.90,48,2
+si_energetica,prod_energetica,prov_hidrafit,1.00,48,2
+si_guantes,prod_guantes,prov_fitequip,8.00,10,7
+si_toalla,prod_toalla,prov_fitequip,4.50,20,7
+si_botella,prod_botella,prov_fitequip,2.80,20,7
+si_comba,prod_comba,prov_fitequip,5.50,10,7
+si_esterilla,prod_esterilla,prov_fitequip,10.00,10,7
+si_kettlebell,prod_kettlebell,prov_fitequip,19.00,4,10
+si_banda,prod_banda,prov_fitequip,7.00,10,7

@@ -1,0 +1,8 @@
+id,manager_id/id
+dep_direccion,emp_gerente
+dep_finanzas,emp_contable
+dep_operaciones,emp_encargado
+dep_recepcion,emp_encargado
+dep_entrenamiento,emp_encargado
+dep_marketing,emp_marketing
+dep_informatica,emp_informatica

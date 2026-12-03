@@ -1,0 +1,7 @@
+id,name,is_company,category_id/id,street,city,zip,country_id/id,email,phone,customer_rank
+cli_ana,Ana López Martínez,0,cat_socio_premium,Calle Aragón 120,Barcelona,08011,base.es,ana.lopez@correo.example,600000001,1
+cli_javier,Javier Ruiz Sánchez,0,cat_socio_premium,Calle Valencia 45,Barcelona,08015,base.es,javier.ruiz@correo.example,600000002,1
+cli_maria,María Fernández Pérez,0,cat_socio_estandar,Gran Vía 300,Barcelona,08013,base.es,maria.fernandez@correo.example,600000003,1
+cli_pedro,Pedro García Torres,0,cat_socio_estandar,Calle Balmes 88,Barcelona,08008,base.es,pedro.garcia@correo.example,600000004,1
+cli_sofia,Sofía Martín Romero,0,cat_socio_estandar,Calle Sants 150,Barcelona,08028,base.es,sofia.martin@correo.example,600000005,1
+cli_club,Club Atlético Barrio Sur,1,cat_cliente_ocasional,Calle del Estadio 1,Barcelona,08038,base.es,club@barriosur.example,930000500,1

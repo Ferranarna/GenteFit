@@ -1,0 +1,5 @@
+id,name,is_company,category_id/id,street,city,zip,country_id/id,email,phone,supplier_rank
+prov_nutrisport,NutriSport Ibérica S.L.,1,cat_prov_suplementos,Polígono Industrial Sur 12,Valencia,46000,base.es,pedidos@nutrisport.example,960000100,1
+prov_hidrafit,HidraFit Bebidas S.A.,1,cat_prov_suplementos,Avenida del Puerto 45,Tarragona,43000,base.es,ventas@hidrafit.example,977000200,1
+prov_fitequip,FitEquip Material Deportivo S.L.,1,cat_prov_material,Calle Industria 8,Madrid,28000,base.es,comercial@fitequip.example,910000300,1
+prov_limpiezas,Limpiezas Brillo S.L.,1,cat_prov_servicios,Calle Mayor 3,Barcelona,08002,base.es,info@brillo.example,930000400,1

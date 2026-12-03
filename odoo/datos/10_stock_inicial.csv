@@ -1,0 +1,16 @@
+product_id,location_id/id,inventory_quantity
+[PRO-001] Proteína whey chocolate 1 kg,stock.stock_location_stock,12
+[PRO-002] Proteína whey vainilla 1 kg,stock.stock_location_stock,10
+[PRO-003] Proteína vegana 750 g,stock.stock_location_stock,6
+[BAR-001] Barrita proteica chocolate 60 g,stock.stock_location_stock,60
+[BAR-002] Barrita proteica cacahuete 60 g,stock.stock_location_stock,48
+[BAR-003] Barrita de avena y frutos rojos 40 g,stock.stock_location_stock,40
+[BEB-001] Agua mineral 50 cl,stock.stock_location_stock,120
+[BEB-002] Bebida isotónica 50 cl,stock.stock_location_stock,48
+[BEB-003] Bebida energética 25 cl,stock.stock_location_stock,36
+[ACC-001] Guantes de entrenamiento,stock.stock_location_stock,8
+[ACC-002] Toalla de microfibra GenteFit,stock.stock_location_stock,15
+[ACC-003] Botella shaker 700 ml,stock.stock_location_stock,20
+[ACC-004] Comba de velocidad,stock.stock_location_stock,6
+[EQU-001] Esterilla de yoga 6 mm,stock.stock_location_stock,10
+[EQU-003] Banda elástica de resistencia (set de 3),stock.stock_location_stock,5

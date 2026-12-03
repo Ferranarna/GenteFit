@@ -1,0 +1,9 @@
+id,name,parent_id/id
+cat_clientes,Clientes,
+cat_socio_premium,Socio Premium,cat_clientes
+cat_socio_estandar,Socio Estándar,cat_clientes
+cat_cliente_ocasional,Cliente ocasional,cat_clientes
+cat_proveedores,Proveedores,
+cat_prov_suplementos,Proveedor de suplementación,cat_proveedores
+cat_prov_material,Proveedor de material deportivo,cat_proveedores
+cat_prov_servicios,Proveedor de servicios,cat_proveedores
